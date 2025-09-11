@@ -1,0 +1,22 @@
+---
+import "../styles/global.css"
+const { title } = Astro.props
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<style is:global>
+			[x-cloak] {
+				display: none !important;
+			}
+		</style>
+		<title>{title ?? "Astro"}</title>
+		<script src="../scripts/global.js"></script>
+	</head>
+	<body>
+		<slot />
+	</body>
+</html>
