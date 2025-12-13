@@ -9,13 +9,18 @@
     "format": "prettier ./src/**/*.{astro,css,js,json,ts} --write --no-error-on-unmatched-pattern"
   },
   "dependencies": {
-    "@aaronbushnell/alpinejs-history": "^1.0.0",
+    "@alpinejs/anchor": "^3.15.0",
+    "@alpinejs/collapse": "^3.15.0",
+    "@alpinejs/focus": "^3.15.0",
+    "@alpinejs/persist": "^3.15.0",
     "alpinejs": "^3.15.0",
     "astro": "^5.13.7"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.1.13",
-    "tailwindcss": "^4.1.13"
+    "prettier": "^3.6.2",
+    "tailwindcss": "^4.1.13",
+    "prettier-plugin-astro": "^0.14.1"
   },
   "optionalDependencies": {
     "@rollup/rollup-linux-x64-gnu": "^4.50.1",
